@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,33 +8,36 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
     <!-- FontAwesome for RPG Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Chart.js for Stats Radar -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Background Canvas for Falling Ice Crystals / Snow -->
     <canvas id="snow-canvas"></canvas>
 
     <!-- App Container -->
     <div class="app-container">
-        
+
         <!-- TOP HUD (Heads-Up Display) -->
         <header class="hud-header glass-card">
             <div class="hud-brand">
                 <span class="pulse-dot"></span>
-                <h1 class="glitch-text" data-text="HANSEN.SYS">HANSEN.SYS</h1>
+                <h1 class="glitch-text" data-text="HANSEN">HANSEN</h1>
             </div>
-            
+
             <div class="hud-controls">
                 <!-- Sound Toggle -->
                 <button id="sound-btn" class="hud-btn glass-btn" title="Toggle Sound">
                     <i class="fa-solid fa-volume-high"></i>
                 </button>
-                
+
                 <!-- Language Toggle -->
                 <button id="lang-btn" class="hud-btn glass-btn">
                     <span class="active-lang">EN</span>
@@ -45,7 +49,7 @@
 
         <!-- MAIN INTERACTIVE BOARD -->
         <main class="main-board">
-            
+
             <!-- LEFT PANEL: CHARACTER STATS -->
             <section class="left-panel glass-card">
                 <div class="character-header">
@@ -84,7 +88,8 @@
                     <h3 class="section-title" data-key="attributes-title">Attributes</h3>
                     <div class="stats-grid">
                         <div class="stat-item" title="Frontend & Layout coding speed">
-                            <span class="stat-name"><i class="fa-solid fa-wand-magic-sparkles"></i> STR (Frontend)</span>
+                            <span class="stat-name"><i class="fa-solid fa-wand-magic-sparkles"></i> STR
+                                (Frontend)</span>
                             <span class="stat-val">80</span>
                         </div>
                         <div class="stat-item" title="Backend architecture strength">
@@ -110,7 +115,7 @@
 
             <!-- RIGHT PANEL: WORKSPACE / QUESTS & INVENTORY -->
             <section class="right-panel">
-                
+
                 <!-- HUD Navigation Tabs -->
                 <nav class="hud-tabs">
                     <button class="tab-btn active glass-btn" data-tab="quests">
@@ -127,21 +132,25 @@
                 <!-- TAB CONTENT: QUEST LOG (EXPERIENCE & EDUCATION) -->
                 <div id="quests-tab" class="tab-content active">
                     <div class="quest-list-container">
-                        
+
                         <!-- Quest Item 1 (TCM Mobile Dev) -->
                         <div class="quest-card glass-card quest-active">
                             <div class="quest-header">
                                 <div class="quest-info">
                                     <span class="quest-tag main-quest" data-key="quest-type-main">Main Quest</span>
                                     <h3 class="quest-title" data-key="quest-title-1">TCM Patient Data Management</h3>
-                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Jan 2025 – Feb 2025 | Full-Stack Android Developer</p>
+                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Jan 2025 – Feb 2025 |
+                                        Full-Stack Android Developer</p>
                                 </div>
                                 <div class="quest-status">
-                                    <span class="status-badge complete" data-key="quest-status-complete">COMPLETED</span>
+                                    <span class="status-badge complete"
+                                        data-key="quest-status-complete">COMPLETED</span>
                                 </div>
                             </div>
                             <div class="quest-body">
-                                <p class="quest-desc" data-key="quest-desc-1">Developed a mobile-based patient records management system using Android SDK (Java) and SQLite. Designed high-speed local databases enabling seamless offline synchronization.</p>
+                                <p class="quest-desc" data-key="quest-desc-1">Developed a mobile-based patient records
+                                    management system using Android SDK (Java) and SQLite. Designed high-speed local
+                                    databases enabling seamless offline synchronization.</p>
                                 <div class="quest-rewards">
                                     <span class="reward-title" data-key="rewards-label">Rewards:</span>
                                     <span class="reward-badge"><i class="fa-brands fa-android"></i> Android SDK</span>
@@ -156,15 +165,20 @@
                             <div class="quest-header">
                                 <div class="quest-info">
                                     <span class="quest-tag side-quest" data-key="quest-type-side">Side Quest</span>
-                                    <h3 class="quest-title" data-key="quest-title-2">Employee Management (DISKOMINFO)</h3>
-                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Feb 2024 – Jul 2024 | Web Developer (Intern)</p>
+                                    <h3 class="quest-title" data-key="quest-title-2">Employee Management (DISKOMINFO)
+                                    </h3>
+                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Feb 2024 – Jul 2024 | Web
+                                        Developer (Intern)</p>
                                 </div>
                                 <div class="quest-status">
-                                    <span class="status-badge complete" data-key="quest-status-complete">COMPLETED</span>
+                                    <span class="status-badge complete"
+                                        data-key="quest-status-complete">COMPLETED</span>
                                 </div>
                             </div>
                             <div class="quest-body">
-                                <p class="quest-desc" data-key="quest-desc-2">Collaborated on a web application for DISKOMINFO-SP Banyuasin using Laravel and MySQL. Managed database design and built key features for tracking employee metrics.</p>
+                                <p class="quest-desc" data-key="quest-desc-2">Collaborated on a web application for
+                                    DISKOMINFO-SP Banyuasin using Laravel and MySQL. Managed database design and built
+                                    key features for tracking employee metrics.</p>
                                 <div class="quest-rewards">
                                     <span class="reward-title" data-key="rewards-label">Rewards:</span>
                                     <span class="reward-badge"><i class="fa-brands fa-laravel"></i> Laravel</span>
@@ -180,19 +194,24 @@
                                 <div class="quest-info">
                                     <span class="quest-tag guild-quest" data-key="quest-type-guild">Guild Quest</span>
                                     <h3 class="quest-title" data-key="quest-title-3">Inventory Management System</h3>
-                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Mar 2024 – May 2024 | Software Developer</p>
+                                    <p class="quest-meta"><i class="fa-solid fa-calendar"></i> Mar 2024 – May 2024 |
+                                        Software Developer</p>
                                 </div>
                                 <div class="quest-status">
-                                    <span class="status-badge complete" data-key="quest-status-complete">COMPLETED</span>
+                                    <span class="status-badge complete"
+                                        data-key="quest-status-complete">COMPLETED</span>
                                 </div>
                             </div>
                             <div class="quest-body">
-                                <p class="quest-desc" data-key="quest-desc-3">Engineered an inventory tracking system for a warehouse, optimizing stock-in and stock-out queries using vanilla PHP and MySQL. Designed simple responsive monitoring dashboards.</p>
+                                <p class="quest-desc" data-key="quest-desc-3">Engineered an inventory tracking system
+                                    for a warehouse, optimizing stock-in and stock-out queries using vanilla PHP and
+                                    MySQL. Designed simple responsive monitoring dashboards.</p>
                                 <div class="quest-rewards">
                                     <span class="reward-title" data-key="rewards-label">Rewards:</span>
                                     <span class="reward-badge"><i class="fa-brands fa-php"></i> Vanilla PHP</span>
                                     <span class="reward-badge"><i class="fa-solid fa-database"></i> MySQL</span>
-                                    <span class="reward-badge"><i class="fa-solid fa-box-open"></i> Inventory Flow</span>
+                                    <span class="reward-badge"><i class="fa-solid fa-box-open"></i> Inventory
+                                        Flow</span>
                                 </div>
                             </div>
                         </div>
@@ -201,16 +220,22 @@
                         <div class="quest-card glass-card quest-education">
                             <div class="quest-header">
                                 <div class="quest-info">
-                                    <span class="quest-tag education-quest" data-key="quest-type-edu">Academy Milestone</span>
-                                    <h3 class="quest-title" data-key="quest-title-4">Universitas Multi Data Palembang</h3>
-                                    <p class="quest-meta"><i class="fa-solid fa-graduation-cap"></i> 2021 – 2025 | Bachelor of Computer Science (S.Kom.)</p>
+                                    <span class="quest-tag education-quest" data-key="quest-type-edu">Academy
+                                        Milestone</span>
+                                    <h3 class="quest-title" data-key="quest-title-4">Universitas Multi Data Palembang
+                                    </h3>
+                                    <p class="quest-meta"><i class="fa-solid fa-graduation-cap"></i> 2021 – 2025 |
+                                        Bachelor of Computer Science (S.Kom.)</p>
                                 </div>
                                 <div class="quest-status">
-                                    <span class="status-badge complete" data-key="quest-status-graduated">GRADUATED</span>
+                                    <span class="status-badge complete"
+                                        data-key="quest-status-graduated">GRADUATED</span>
                                 </div>
                             </div>
                             <div class="quest-body">
-                                <p class="quest-desc" data-key="quest-desc-4">Graduated with a GPA of 3.81/4.00, focusing on software development, artificial intelligence, and database structures.</p>
+                                <p class="quest-desc" data-key="quest-desc-4">Graduated with a GPA of 3.81/4.00,
+                                    focusing on software development, artificial intelligence, and database structures.
+                                </p>
                                 <div class="quest-rewards">
                                     <span class="reward-title" data-key="rewards-label">Rewards:</span>
                                     <span class="reward-badge"><i class="fa-solid fa-scroll"></i> Degree (S.Kom)</span>
@@ -226,8 +251,9 @@
                 <!-- TAB CONTENT: INVENTORY (PROJECT DETAILS & SKILLS GRID) -->
                 <div id="inventory-tab" class="tab-content">
                     <div class="inventory-grid-wrapper">
-                        <p class="inventory-instruction" data-key="inv-instruction">Select an item in your inventory to inspect its details and attributes.</p>
-                        
+                        <p class="inventory-instruction" data-key="inv-instruction">Select an item in your inventory to
+                            inspect its details and attributes.</p>
+
                         <div class="inventory-grid">
                             <!-- Skill Items / Code tools as inventory -->
                             <div class="inv-slot active" data-item="android">
@@ -262,12 +288,20 @@
                                 <div class="inv-icon"><i class="fa-solid fa-robot"></i></div>
                                 <span class="inv-tooltip">Generative AI</span>
                             </div>
-                            
+
                             <!-- Empty Slots to resemble game inventory -->
-                            <div class="inv-slot"><div class="inv-icon-empty"></div></div>
-                            <div class="inv-slot"><div class="inv-icon-empty"></div></div>
-                            <div class="inv-slot"><div class="inv-icon-empty"></div></div>
-                            <div class="inv-slot"><div class="inv-icon-empty"></div></div>
+                            <div class="inv-slot">
+                                <div class="inv-icon-empty"></div>
+                            </div>
+                            <div class="inv-slot">
+                                <div class="inv-icon-empty"></div>
+                            </div>
+                            <div class="inv-slot">
+                                <div class="inv-icon-empty"></div>
+                            </div>
+                            <div class="inv-slot">
+                                <div class="inv-icon-empty"></div>
+                            </div>
                         </div>
 
                         <!-- Item Detail Inspection Panel -->
@@ -300,7 +334,7 @@
                 <!-- TAB CONTENT: BADGES / ACHIEVEMENTS -->
                 <div id="achievements-tab" class="tab-content">
                     <div class="achievements-list">
-                        
+
                         <!-- Badge 1 -->
                         <div class="achievement-card glass-card">
                             <div class="badge-icon gold-badge">
@@ -309,7 +343,9 @@
                             <div class="achievement-info">
                                 <h3 class="ach-title" data-key="cert-title-1">Database Administrator Certification</h3>
                                 <p class="ach-issuer">Badan Nasional Sertifikasi Profesi (BNSP) | 2025 - 2028</p>
-                                <p class="ach-desc" data-key="cert-desc-1">National accreditation certifying high professional mastery over database optimization, relational architecture, and storage administration.</p>
+                                <p class="ach-desc" data-key="cert-desc-1">National accreditation certifying high
+                                    professional mastery over database optimization, relational architecture, and
+                                    storage administration.</p>
                             </div>
                         </div>
 
@@ -321,7 +357,8 @@
                             <div class="achievement-info">
                                 <h3 class="ach-title" data-key="cert-title-2">SAP S/4HANA & Global Bike Inc.</h3>
                                 <p class="ach-issuer">SAP University Alliances | Feb 2023</p>
-                                <p class="ach-desc" data-key="cert-desc-2">Verified competence in enterprise resource planning, SAP Fiori UX navigation, and global bike corporation data flows.</p>
+                                <p class="ach-desc" data-key="cert-desc-2">Verified competence in enterprise resource
+                                    planning, SAP Fiori UX navigation, and global bike corporation data flows.</p>
                             </div>
                         </div>
 
@@ -333,7 +370,8 @@
                             <div class="achievement-info">
                                 <h3 class="ach-title" data-key="cert-title-3">Coding Camp 2026 – Gen AI Engineer</h3>
                                 <p class="ach-issuer">DBS Foundation 2.0 | May 2026 - May 2029</p>
-                                <p class="ach-desc" data-key="cert-desc-3">Completed training as a Gen AI Engineer, specializing in prompt orchestration, LLM fine-tuning, and AI system design.</p>
+                                <p class="ach-desc" data-key="cert-desc-3">Completed training as a Gen AI Engineer,
+                                    specializing in prompt orchestration, LLM fine-tuning, and AI system design.</p>
                             </div>
                         </div>
 
@@ -348,8 +386,10 @@
         <footer class="hud-footer glass-card">
             <div class="footer-stats">
                 <span><i class="fa-solid fa-map-pin"></i> Palembang, Indonesia</span>
-                <span><i class="fa-solid fa-envelope"></i> <a href="mailto:hansentan02193@gmail.com">hansentan02193@gmail.com</a></span>
-                <span><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/hansen-tan" target="_blank">LinkedIn</a></span>
+                <span><i class="fa-solid fa-envelope"></i> <a
+                        href="mailto:hansentan02193@gmail.com">hansentan02193@gmail.com</a></span>
+                <span><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/hansen-tan"
+                        target="_blank">LinkedIn</a></span>
             </div>
             <div class="game-version">
                 <span>BUILD v2026.07.08</span>
@@ -361,4 +401,5 @@
     <!-- Core App JS -->
     <script src="app.js"></script>
 </body>
+
 </html>
